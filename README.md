@@ -1,8 +1,11 @@
 # Scam Shield
 
-> Instant scam detection and risk analysis for suspicious messages, phone calls, and payment requests.
+> **Hackathon Project:** Multilingual (English, Hindi, Kannada) scam detection prototype for suspicious SMS, phone calls, and UPI payment requests.
 
-Scam Shield helps students, first-time earners, and family members pause before reacting to deceptive communications. Users paste or describe a suspicious SMS, select phone call warning signs, or check a UPI payment request. The engine returns an understandable risk score (0–100), verdict, identified red flags, plain explanation, and a safe recommended next step.
+Live Demo (GitHub Pages): https://poorvith-mp.github.io/scam-shield/  
+Repository: https://github.com/poorvith-mp/scam-shield
+
+Scam Shield helps students, first-time earners, and family members pause before reacting to deceptive communications. Users paste or describe a suspicious SMS, select phone call warning signs, or check a UPI payment request. The engine returns an understandable risk score (0 to 100), verdict, identified red flags, plain explanation, and a safe recommended next step.
 
 ---
 
